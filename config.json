@@ -1,0 +1,14 @@
+{
+  "hold_time": 0.6,
+  "cooldown": 1.0,
+  "pinch_threshold": 0.25,
+  "volume_step": 0.04,
+  "keymap": {
+    "SWIPE_RIGHT": "right",
+    "SWIPE_LEFT": "left",
+    "TWO_FINGERS": "playpause",
+    "FIST": "volumemute",
+    "VOLUME_UP": "volumeup",
+    "VOLUME_DOWN": "volumedown"
+  }
+}
